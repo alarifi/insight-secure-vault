@@ -6,9 +6,9 @@
   <p><strong>Native Windows File & Folder Protection, Locking, Hiding & Encryption Utility</strong></p>
   <p>
     <a href="./README.ar.md">العربية</a> ·
-    <a href="https://software.insight-ye.com/">Official Website</a> ·
-    <a href="https://github.com/alarifi/insight-secure-vault/releases">GitHub Releases</a> ·
-    <a href="https://github.com/InsightSoftwareHub">Insight Software Hub</a>
+    Official Website ·
+    GitHub Releases ·
+    Insight Software Hub
   </p>
 </div>
 
@@ -20,7 +20,7 @@
 
 - **Current Release:** `v1.3.0` (`2026-12-24`)
 - **Distribution:** Windows Setup Installer (`x64`) only. *(No portable edition is published for v1.3.0.)*
-- **Publisher:** [Insight Software Hub](https://github.com/InsightSoftwareHub) / [alarifi](https://github.com/alarifi)
+- **Publisher:** Insight Software Hub / alarifi
 
 ## What's New in v1.3.0
 
@@ -54,7 +54,7 @@
 
 | Edition | Download | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| **Windows Setup Installer (x64)** | [INSIGHT_Secure_Vault_Setup_v1.3.0_Free.exe](https://github.com/alarifi/insight-secure-vault/releases/download/V1.3.0/INSIGHT_Secure_Vault_Setup_v1.3.0_Free.exe) | 9.46 MB (9,918,934 bytes) | `130A1E151DDFC57A2F7D12EAE9E6B618249F4CF9CD0947A6DFC1E9587F309747` |
+| **Windows Setup Installer (x64)** | INSIGHT_Secure_Vault_Setup_v1.3.0_Free.exe | 9.46 MB (9,918,934 bytes) | `130A1E151DDFC57A2F7D12EAE9E6B618249F4CF9CD0947A6DFC1E9587F309747` |
 
 > **Verification Note:** SHA-256 confirms file integrity against corruption or tampering; it is **not** an Authenticode digital signature. The installer and binaries are currently **unsigned**, so Windows SmartScreen may show a reputation warning.
 
@@ -67,7 +67,7 @@
 
 ## Installation & Quick Start
 
-1. Download `INSIGHT_Secure_Vault_Setup_v1.3.0_Free.exe` from the [Releases page](https://github.com/alarifi/insight-secure-vault/releases).
+1. Download `INSIGHT_Secure_Vault_Setup_v1.3.0_Free.exe` from the Releases page.
 2. *(Optional)* Verify the SHA-256 checksum using PowerShell:
    ```powershell
    Get-FileHash .\INSIGHT_Secure_Vault_Setup_v1.3.0_Free.exe -Algorithm SHA256
@@ -86,7 +86,7 @@
 ## Privacy & Links
 
 - **Privacy:** Encryption keys, master password verification, and folder operations remain local on your device. No telemetry or adware is bundled.
-- **Official Website:** https://software.insight-ye.com/
-- **Organization:** https://github.com/InsightSoftwareHub
-- **Maintainer:** https://github.com/alarifi
-- **Issues & Feedback:** [GitHub Issues](https://github.com/alarifi/insight-secure-vault/issues)
+- **Official Website:** 
+- **Organization:** 
+- **Maintainer:** 
+- **Issues & Feedback:** GitHub Issues
